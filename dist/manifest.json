@@ -1,0 +1,17 @@
+{
+  "name": "网络面板lite",
+  "icon": "icon.png",
+  "version": "1.0.2",
+  "description": "网络面板lite：把 MU300 状态推到小米手环，支持 OpenWrt(ubus) 与 UFI(2333 ufitools) 两种设备，只接收重启指令",
+  "author": "linote",
+  "website": "https://www.linote.top",
+  "entry": "plugin.wasm",
+  "wasi_version": 3,
+  "api_level": 4,
+  "permissions": [
+    "device",
+    "interconnect",
+    "register_interconnect_recv",
+    "network"
+  ]
+}
