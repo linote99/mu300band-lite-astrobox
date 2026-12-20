@@ -1,7 +1,7 @@
 {
   "name": "网络面板",
   "icon": "icon.png",
-  "version": "1.7.16",
+  "version": "1.7.21",
   "description": "网络面板：把 MU300 状态推到小米手环/手表，支持 OpenWrt(ubus) 与 UFI(2333 ufitools) 两种设备，看板与重启免费，完整控制功能爱发电解锁",
   "author": "linote",
   "website": "https://www.linote.top",
